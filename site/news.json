@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-11-28T08:28:27.595Z",
+  "updatedAt": "2026-11-29T07:58:04.690Z",
   "items": [
+    {
+      "id": "Simon Willison-https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously )",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "date": "2026-11-28T17:45:40.000Z",
+      "source": "Simon Willison",
+      "sourceHomepage": "https://simonwillison.net/",
+      "kind": "expert",
+      "region": "global",
+      "accent": "#8d5bd3",
+      "score": 8,
+      "takeaway": "专家观点：帮助理解影响，不替代官方事实。"
+    },
+    {
+      "id": "Simon Willison-https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "title": "datasette-charts-pie 0.1a0",
+      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Su",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "date": "2026-11-28T06:28:23.000Z",
+      "source": "Simon Willison",
+      "sourceHomepage": "https://simonwillison.net/",
+      "kind": "expert",
+      "region": "global",
+      "accent": "#8d5bd3",
+      "score": 3,
+      "takeaway": "专家观点：帮助理解影响，不替代官方事实。"
+    },
     {
       "id": "Simon Willison-https://simonwillison.net/2026/Nov/27/datasette-charts/",
       "title": "datasette-charts 0.4a0",
@@ -450,20 +478,6 @@
       "takeaway": "专家观点：帮助理解影响，不替代官方事实。"
     },
     {
-      "id": "Simon Willison-https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-      "title": "Quoting Levent Alpöge",
-      "summary": "I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis. In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time, the Extended Riemann Hypothesis too. Claude and I have also ",
-      "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-      "date": "2026-11-20T16:30:48.000Z",
-      "source": "Simon Willison",
-      "sourceHomepage": "https://simonwillison.net/",
-      "kind": "expert",
-      "region": "global",
-      "accent": "#8d5bd3",
-      "score": 4,
-      "takeaway": "专家观点：帮助理解影响，不替代官方事实。"
-    },
-    {
       "id": "OpenAI-https://openai.com/index/combatting-adversarial-distillation",
       "title": "Combatting adversarial distillation",
       "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
@@ -475,20 +489,6 @@
       "region": "global",
       "accent": "#101010",
       "score": 3
-    },
-    {
-      "id": "Simon Willison-https://simonwillison.net/2026/Nov/20/llm-gemini/",
-      "title": "llm-gemini 0.38.1",
-      "summary": "Release: llm-gemini 0.38.1 Gemini 4 Carbon only supports low , medium and high reasoning levels - but Gemini 4 Hydrogen and Gemini 4 Neon both have an extra xhigh level. I missed that when I added those models to the llm-gemini plugin, which is now fixed in this dot release. The ",
-      "url": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
-      "date": "2026-11-20T03:01:57.000Z",
-      "source": "Simon Willison",
-      "sourceHomepage": "https://simonwillison.net/",
-      "kind": "expert",
-      "region": "global",
-      "accent": "#8d5bd3",
-      "score": 3,
-      "takeaway": "专家观点：帮助理解影响，不替代官方事实。"
     },
     {
       "id": "OpenAI-https://openai.com/business/customer-stories/hebbia",
@@ -1781,20 +1781,6 @@
       "translationMethod": "editorial",
       "curated": true,
       "takeaway": "可以忽略：目前只面向 Grok 或 Cursor Enterprise 客户，与你已有的 ChatGPT Work 自动任务高度重叠。"
-    },
-    {
-      "id": "Ethan Mollick-https://www.oneusefulthing.org/p/agency-and-agents",
-      "title": "Agency and Agents",
-      "summary": "From the Hugging Face Incident to Twilight Factories",
-      "url": "https://www.oneusefulthing.org/p/agency-and-agents",
-      "date": "2026-08-31T00:24:35.000Z",
-      "source": "Ethan Mollick",
-      "sourceHomepage": "https://www.oneusefulthing.org/",
-      "kind": "expert",
-      "region": "global",
-      "accent": "#d55a2a",
-      "score": 3,
-      "takeaway": "专家观点：帮助理解影响，不替代官方事实。"
     }
   ],
   "sources": [
