@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-11-29T07:58:04.690Z",
+  "updatedAt": "2026-11-30T09:01:28.010Z",
   "items": [
+    {
+      "id": "Simon Willison-https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding a",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "date": "2026-11-29T23:58:09.000Z",
+      "source": "Simon Willison",
+      "sourceHomepage": "https://simonwillison.net/",
+      "kind": "expert",
+      "region": "global",
+      "accent": "#8d5bd3",
+      "score": 4,
+      "takeaway": "专家观点：帮助理解影响，不替代官方事实。"
+    },
+    {
+      "id": "Simon Willison-https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "title": "sqlite-utils 4.2.2",
+      "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "date": "2026-11-29T22:28:22.000Z",
+      "source": "Simon Willison",
+      "sourceHomepage": "https://simonwillison.net/",
+      "kind": "expert",
+      "region": "global",
+      "accent": "#8d5bd3",
+      "score": 3,
+      "takeaway": "专家观点：帮助理解影响，不替代官方事实。"
+    },
     {
       "id": "Simon Willison-https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
@@ -21,6 +49,20 @@
       "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Su",
       "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
       "date": "2026-11-28T06:28:23.000Z",
+      "source": "Simon Willison",
+      "sourceHomepage": "https://simonwillison.net/",
+      "kind": "expert",
+      "region": "global",
+      "accent": "#8d5bd3",
+      "score": 3,
+      "takeaway": "专家观点：帮助理解影响，不替代官方事实。"
+    },
+    {
+      "id": "Simon Willison-https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "title": "datasette-charts 0.5a0",
+      "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing ",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "date": "2026-11-28T02:50:55.000Z",
       "source": "Simon Willison",
       "sourceHomepage": "https://simonwillison.net/",
       "kind": "expert",
@@ -423,20 +465,6 @@
       "takeaway": "专家观点：帮助理解影响，不替代官方事实。"
     },
     {
-      "id": "Simon Willison-https://simonwillison.net/2026/Nov/22/select-styling/",
-      "title": "Select Styling Specimens",
-      "summary": "Tool: Select Styling Specimens I got frustrated at how HTML boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome: So I had Claude Fable 5.2 build me this page showing all of the ways they can be styled: Build an HTML page that shows all",
-      "url": "https://simonwillison.net/2026/Nov/22/select-styling/",
-      "date": "2026-11-22T19:45:06.000Z",
-      "source": "Simon Willison",
-      "sourceHomepage": "https://simonwillison.net/",
-      "kind": "expert",
-      "region": "global",
-      "accent": "#8d5bd3",
-      "score": 3,
-      "takeaway": "专家观点：帮助理解影响，不替代官方事实。"
-    },
-    {
       "id": "OpenAI-https://openai.com/index/perplexity-and-intelligence",
       "title": "Perplexity and Intelligence",
       "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
@@ -448,34 +476,6 @@
       "region": "global",
       "accent": "#101010",
       "score": 3
-    },
-    {
-      "id": "Simon Willison-https://simonwillison.net/2026/Nov/21/muru/",
-      "title": "Muru",
-      "summary": "Graham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since. Muru is his new, AI-assisted Rust server that aims to provide the best possible tools for running ASGI and WSGI Python apps both in",
-      "url": "https://simonwillison.net/2026/Nov/21/muru/",
-      "date": "2026-11-21T23:56:28.000Z",
-      "source": "Simon Willison",
-      "sourceHomepage": "https://simonwillison.net/",
-      "kind": "expert",
-      "region": "global",
-      "accent": "#8d5bd3",
-      "score": 4,
-      "takeaway": "专家观点：帮助理解影响，不替代官方事实。"
-    },
-    {
-      "id": "Simon Willison-https://simonwillison.net/2026/Nov/20/ravi-vakil/",
-      "title": "Quoting Ravi Vakil",
-      "summary": "Alessandro Masullo has a proposed proof of [Generalized Riemann Hypothesis], and Brian Conrad has been looking closely at it for months and gave extensive feedback which is being incorporated, and it is so far looking good. It is all human, with no AI. The hope was to bring Aless",
-      "url": "https://simonwillison.net/2026/Nov/20/ravi-vakil/",
-      "date": "2026-11-20T19:21:49.000Z",
-      "source": "Simon Willison",
-      "sourceHomepage": "https://simonwillison.net/",
-      "kind": "expert",
-      "region": "global",
-      "accent": "#8d5bd3",
-      "score": 2,
-      "takeaway": "专家观点：帮助理解影响，不替代官方事实。"
     },
     {
       "id": "OpenAI-https://openai.com/index/combatting-adversarial-distillation",
